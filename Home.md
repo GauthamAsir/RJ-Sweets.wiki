@@ -4,14 +4,14 @@
 ***
 <img src="https://3.bp.blogspot.com/-As516iT5Fg4/XCaboGY7s9I/AAAAAAAAAsI/H73juYD21i8I3QYa3MlRR6eSP1Vfaqm-ACLcBGAs/s1600/institute%2Blogo.PNG">
 
-<center>
 # College Project
 Compatible From Android Version 5.0(Lollipop) upto 10.0(Pie)
-</center>
 
-<center>
+<br>
+
 **Notice:** This is **Work In Progress** so it might not work
 
+<br>
 
 Online Sweets Orderig App for specific store (eg:- like Dominos)
 
